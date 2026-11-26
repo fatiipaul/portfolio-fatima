@@ -1,0 +1,10 @@
+[out:json][timeout:120];
+area["ISO3166-1"="SV"]["admin_level"="2"]->.pais;
+relation(area.pais)["boundary"="administrative"]["admin_level"="4"]["name"="La Libertad"];
+map_to_area->.zona;
+(
+  nwr["amenity"="fuel"]["brand"~"UNO",i](area.zona);
+  nwr["amenity"="fuel"]["name"~"UNO",i](area.zona);
+  nwr["amenity"="fuel"]["operator"~"UNO",i](area.zona);
+);
+out center tags;
