@@ -2,6 +2,9 @@
 
 Portafolio personal desarrollado con Next.js, React, TypeScript y Tailwind CSS. Presenta perfil, formación académica, certificaciones, proyectos, logros, voluntariado y un formulario de contacto con endpoint REST.
 
+## Captura de pantalla
+<img width="958" height="434" alt="image" src="https://github.com/user-attachments/assets/35f8203c-63c7-4b4e-8d68-10fb145b9477" />
+
 ## Tecnologías utilizadas
 - Next.js 14 (App Router)
 - React 18
@@ -80,4 +83,9 @@ public/
 Los archivos enlazados corresponden al material proporcionado. No se recibieron capturas de ejecución para todos los proyectos ni los archivos de una práctica de desarrollo web/backend de clase. El formulario REST incluido pertenece a este portafolio y no se presenta como evidencia de una práctica anterior del curso. No se inventan resultados, responsabilidades ni experiencias laborales.
 
 ## Aprendizajes
-Este portafolio reúne experiencias de programación, algoritmos, análisis de datos, fundamentos de Machine Learning, desarrollo de interfaces, comunicación, participación académica y servicio comunitario.
+
+El desarrollo de este portafolio me permitió aplicar y fortalecer mis conocimientos en programación y desarrollo web. Durante el proceso aprendí a utilizar Next.js, React, TypeScript y Tailwind CSS para construir una aplicación web organizada y adaptable.
+
+También adquirí experiencia en el uso de Git y GitHub para administrar el código fuente, así como en el despliegue de aplicaciones mediante Vercel. Además, comprendí cómo estructurar una API REST, validar información enviada mediante formularios y documentar proyectos académicos.
+
+Finalmente, este trabajo me permitió reconocer la importancia de presentar los proyectos de manera clara, organizada y profesional, destacando tanto los conocimientos técnicos como las experiencias académicas y personales.
